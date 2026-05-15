@@ -1,0 +1,14 @@
+C:\Users\drive\source\repos\Lab4_Patterns\bin\Debug\net8.0\Lab4_Patterns.exe
+C:\Users\drive\source\repos\Lab4_Patterns\bin\Debug\net8.0\Lab4_Patterns.deps.json
+C:\Users\drive\source\repos\Lab4_Patterns\bin\Debug\net8.0\Lab4_Patterns.runtimeconfig.json
+C:\Users\drive\source\repos\Lab4_Patterns\bin\Debug\net8.0\Lab4_Patterns.dll
+C:\Users\drive\source\repos\Lab4_Patterns\bin\Debug\net8.0\Lab4_Patterns.pdb
+C:\Users\drive\source\repos\Lab4_Patterns\obj\Debug\net8.0\Lab4_Patterns.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\drive\source\repos\Lab4_Patterns\obj\Debug\net8.0\Lab4_Patterns.AssemblyInfoInputs.cache
+C:\Users\drive\source\repos\Lab4_Patterns\obj\Debug\net8.0\Lab4_Patterns.AssemblyInfo.cs
+C:\Users\drive\source\repos\Lab4_Patterns\obj\Debug\net8.0\Lab4_Patterns.csproj.CoreCompileInputs.cache
+C:\Users\drive\source\repos\Lab4_Patterns\obj\Debug\net8.0\Lab4_Patterns.dll
+C:\Users\drive\source\repos\Lab4_Patterns\obj\Debug\net8.0\refint\Lab4_Patterns.dll
+C:\Users\drive\source\repos\Lab4_Patterns\obj\Debug\net8.0\Lab4_Patterns.pdb
+C:\Users\drive\source\repos\Lab4_Patterns\obj\Debug\net8.0\Lab4_Patterns.genruntimeconfig.cache
+C:\Users\drive\source\repos\Lab4_Patterns\obj\Debug\net8.0\ref\Lab4_Patterns.dll

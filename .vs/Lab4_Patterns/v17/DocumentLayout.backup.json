@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\drive\\source\\repos\\Lab4_Patterns\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB52613-25AB-4F8B-9137-BBD7A7B0B4AE}|Lab4_Patterns.csproj|c:\\users\\drive\\source\\repos\\lab4_patterns\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FB52613-25AB-4F8B-9137-BBD7A7B0B4AE}|Lab4_Patterns.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB52613-25AB-4F8B-9137-BBD7A7B0B4AE}|Lab4_Patterns.csproj|c:\\users\\drive\\source\\repos\\lab4_patterns\\taskmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FB52613-25AB-4F8B-9137-BBD7A7B0B4AE}|Lab4_Patterns.csproj|solutionrelative:taskmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB52613-25AB-4F8B-9137-BBD7A7B0B4AE}|Lab4_Patterns.csproj|c:\\users\\drive\\source\\repos\\lab4_patterns\\paymentsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FB52613-25AB-4F8B-9137-BBD7A7B0B4AE}|Lab4_Patterns.csproj|solutionrelative:paymentsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB52613-25AB-4F8B-9137-BBD7A7B0B4AE}|Lab4_Patterns.csproj|c:\\users\\drive\\source\\repos\\lab4_patterns\\fitnesstracker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FB52613-25AB-4F8B-9137-BBD7A7B0B4AE}|Lab4_Patterns.csproj|solutionrelative:fitnesstracker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FitnessTracker.cs",
+              "DocumentMoniker": "C:\\Users\\drive\\source\\repos\\Lab4_Patterns\\FitnessTracker.cs",
+              "RelativeDocumentMoniker": "FitnessTracker.cs",
+              "ToolTip": "C:\\Users\\drive\\source\\repos\\Lab4_Patterns\\FitnessTracker.cs",
+              "RelativeToolTip": "FitnessTracker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:08:14.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PaymentSystem.cs",
+              "DocumentMoniker": "C:\\Users\\drive\\source\\repos\\Lab4_Patterns\\PaymentSystem.cs",
+              "RelativeDocumentMoniker": "PaymentSystem.cs",
+              "ToolTip": "C:\\Users\\drive\\source\\repos\\Lab4_Patterns\\PaymentSystem.cs*",
+              "RelativeToolTip": "PaymentSystem.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:07:32.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskManager.cs",
+              "DocumentMoniker": "C:\\Users\\drive\\source\\repos\\Lab4_Patterns\\TaskManager.cs",
+              "RelativeDocumentMoniker": "TaskManager.cs",
+              "ToolTip": "C:\\Users\\drive\\source\\repos\\Lab4_Patterns\\TaskManager.cs*",
+              "RelativeToolTip": "TaskManager.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:06:12.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\drive\\source\\repos\\Lab4_Patterns\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\drive\\source\\repos\\Lab4_Patterns\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAwwF0AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T07:39:00.92Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
