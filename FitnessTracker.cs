@@ -34,7 +34,7 @@ namespace Lab4_Patterns
         public void AddSteps(int steps)
         {
             _currentSteps += steps;
-            Console.WriteLine($"Додано {steps} кроків.");
+            Console.WriteLine($"Додано {steps} кроків.!");
             Notify();
         }
 

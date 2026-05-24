@@ -36,7 +36,7 @@
               "RelativeDocumentMoniker": "FitnessTracker.cs",
               "ToolTip": "C:\\Users\\drive\\source\\repos\\Lab4_Patterns\\FitnessTracker.cs",
               "RelativeToolTip": "FitnessTracker.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAAADEAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwCQAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-15T08:08:14.853Z",
               "EditorCaption": ""
@@ -51,8 +51,7 @@
               "RelativeToolTip": "PaymentSystem.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-15T08:07:32.633Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-15T08:07:32.633Z"
             },
             {
               "$type": "Document",
@@ -64,8 +63,7 @@
               "RelativeToolTip": "TaskManager.cs",
               "ViewState": "AgIAABkAAAAAAAAAAAAAADcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-15T08:06:12.732Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-15T08:06:12.732Z"
             },
             {
               "$type": "Document",
@@ -77,8 +75,7 @@
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAEEAAAAAAAAAAAAwwGcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-15T07:39:00.92Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-15T07:39:00.92Z"
             }
           ]
         }
